@@ -1,0 +1,5 @@
+D:\C#\gestionProduitCSharp\obj\Debug\net9.0\gestionProduitCSharp.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\gestionProduitCSharp\obj\Debug\net9.0\gestionProduitCSharp.AssemblyInfoInputs.cache
+D:\C#\gestionProduitCSharp\obj\Debug\net9.0\gestionProduitCSharp.AssemblyInfo.cs
+D:\C#\gestionProduitCSharp\obj\Debug\net9.0\gestionProduitCSharp.csproj.CoreCompileInputs.cache
+D:\C#\gestionProduitCSharp\obj\Debug\net9.0\gestionProduitCSharp.sourcelink.json

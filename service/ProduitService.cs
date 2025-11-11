@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using GestionProduits.Entity;
+using GestionProduitCSharp.entity;
 
-namespace GestionProduits.Service
+namespace GestionProduitCSharp.service
 {
     public class ProduitService
     {

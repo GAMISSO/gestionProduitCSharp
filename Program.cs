@@ -1,5 +1,5 @@
-using System;
-using GestionProduits.Service;
+﻿using System;
+using GestionProduitCSharp.Service;
 
 namespace GestionProduits.View
 {

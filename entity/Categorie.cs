@@ -1,4 +1,4 @@
-namespace GestionProduits.Entity
+namespace GestionProduitCSharp.entity
 {
     public class Categorie
     {

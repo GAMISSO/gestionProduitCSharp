@@ -1,8 +1,8 @@
 using System;
-using GestionProduits.Entity;
-using GestionProduits.Service;
+using GestionProduitCSharp.Entity;
+using GestionProduitCSharp.Service;
 
-namespace GestionProduits.View
+namespace GestionProduitCSharp.view
 {
     public class CategorieView
     {
