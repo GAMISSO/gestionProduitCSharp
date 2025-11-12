@@ -1,7 +1,7 @@
 ﻿using System;
-using GestionProduitCSharp.Service;
+using GestionProduitCSharp.service;
 
-namespace GestionProduits.View
+namespace GestionProduitCSharp.view
 {
     class Program
     {

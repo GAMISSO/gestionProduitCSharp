@@ -3,3 +3,13 @@ D:\C#\gestionProduitCSharp\obj\Debug\net9.0\gestionProduitCSharp.AssemblyInfoInp
 D:\C#\gestionProduitCSharp\obj\Debug\net9.0\gestionProduitCSharp.AssemblyInfo.cs
 D:\C#\gestionProduitCSharp\obj\Debug\net9.0\gestionProduitCSharp.csproj.CoreCompileInputs.cache
 D:\C#\gestionProduitCSharp\obj\Debug\net9.0\gestionProduitCSharp.sourcelink.json
+D:\C#\gestionProduitCSharp\bin\Debug\net9.0\gestionProduitCSharp.exe
+D:\C#\gestionProduitCSharp\bin\Debug\net9.0\gestionProduitCSharp.deps.json
+D:\C#\gestionProduitCSharp\bin\Debug\net9.0\gestionProduitCSharp.runtimeconfig.json
+D:\C#\gestionProduitCSharp\bin\Debug\net9.0\gestionProduitCSharp.dll
+D:\C#\gestionProduitCSharp\bin\Debug\net9.0\gestionProduitCSharp.pdb
+D:\C#\gestionProduitCSharp\obj\Debug\net9.0\gestionProduitCSharp.dll
+D:\C#\gestionProduitCSharp\obj\Debug\net9.0\refint\gestionProduitCSharp.dll
+D:\C#\gestionProduitCSharp\obj\Debug\net9.0\gestionProduitCSharp.pdb
+D:\C#\gestionProduitCSharp\obj\Debug\net9.0\gestionProduitCSharp.genruntimeconfig.cache
+D:\C#\gestionProduitCSharp\obj\Debug\net9.0\ref\gestionProduitCSharp.dll

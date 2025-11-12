@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "gestionProduitCSharp/1.0.0": {
+        "runtime": {
+          "gestionProduitCSharp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "gestionProduitCSharp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

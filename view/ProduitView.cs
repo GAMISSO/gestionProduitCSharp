@@ -1,6 +1,6 @@
 using System;
-using GestionProduitCSharp.Entity;
-using GestionProduitCSharp.Service;
+using GestionProduitCSharp.entity;
+using GestionProduitCSharp.service;
 
 namespace GestionProduitCSharp.view
 {
